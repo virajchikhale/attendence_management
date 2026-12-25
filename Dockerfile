@@ -1,5 +1,5 @@
 # Student Attendance Management System - PHP 8.3 + Apache
-FROM php:8.3-apache
+FROM php:8.6-apache
 
 # PDO PostgreSQL driver used by includes/connection.php
 RUN apt-get update \
